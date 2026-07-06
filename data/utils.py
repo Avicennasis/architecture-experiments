@@ -92,7 +92,7 @@ class CustomDataSource(seqio.FileDataSource):
                 num_input_examples: Optional[Mapping[str, int]] = None,
                 caching_permitted: bool = True,
                 file_shuffle_buffer_size: Optional[int] = None):
-        """TextLineDataSource constructor.
+        """CustomDataSource constructor.
         Args:
         split_to_filepattern: a mapping from split names to filepatterns to be
             expanded with glob.
